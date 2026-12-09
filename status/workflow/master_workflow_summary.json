@@ -1,10 +1,10 @@
 {
-  "workflow_id": "48025964747",
+  "workflow_id": "48263170517",
   "trigger": "schedule",
   "action": "定时任务",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "sites": ["advanced_antidetect","heimao","jd","jd_products","pm001","xiaohongshu"],
-  "timestamp": "2026-12-08T09:06:54Z",
+  "timestamp": "2026-12-09T08:41:31Z",
   "results": {
     "setup": "success",
     "proxy_pool": "success",
@@ -12,5 +12,5 @@
     "analyze": "skipped",
     "dashboard": "failure"
   },
-  "url": "https://github.com/bageyalu160/universal-scraper-auto/actions/runs/48025964747"
+  "url": "https://github.com/bageyalu160/universal-scraper-auto/actions/runs/48263170517"
 }
